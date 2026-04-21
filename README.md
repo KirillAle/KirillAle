@@ -1,6 +1,4 @@
-## Hi there 👋
-
-Hi, I'm Kirill 👋
+##Hi, I'm Kirill 👋
 
 Android developer who makes apps that (mostly) don’t crash.
 
