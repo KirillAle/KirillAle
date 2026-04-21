@@ -1,16 +1,25 @@
 ## Hi there 👋
 
-<!--
-**KirillAle/KirillAle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Kirill 👋
 
-Here are some ideas to get you started:
+Android developer who makes apps that (mostly) don’t crash.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 What I do
+Build Android apps with Kotlin & a bit of Java
+Break things → fix them → call it experience
+
+🧠 Tech stack
+Core: Kotlin, Android SDK, Jetpack Compose, MVVM, Clean Architecture
+Async: Coroutines, Flow, RxJava
+DI: Hilt, Dagger 2
+Data: SQL, SQLite, PostgreSQL, Ktorm
+Networking: REST API, Retrofit
+Other: Git, Multi-module, Navigation Component, SOLID, Material Design
+
+🧩 Projects
+🌍 TravelTech app — team project, real product, real problems
+🤖 Telegram booking bot — my own tool to automate things I was tired of doing manually
+🧭 Currently
+Improving architecture decisions
+Writing cleaner, simpler, faster code
+Trying not to overengineer (sometimes failing)
